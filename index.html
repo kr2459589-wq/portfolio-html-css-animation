@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio</title>
+    <link
+      rel="shortcut icon"
+      href="./assets/portfolio.png"
+      type="image/x-icon"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+      integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Pacifico&family=Solway:wght@300;400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+    />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <img src="./assets/logo.png" alt="" />
+        <ul>
+          <li><a href="">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+    <section id="home">
+      <div class="home-contents">
+        <h1 class="animate__animated animate__jello">
+          I' am Ana <span class="secondname">Steev</span>
+        </h1>
+        <p>
+          This is my official portfolio website to describe all the details and
+          work experience in web development.
+        </p>
+        <a target="_blank" href="./assets/doc.pdf">Download CV</a>
+      </div>
+      <div class="home-images">
+        <img class="group-images" id="shape" src="./assets/shape.png" alt="" />
+        <img class="group-images" id="girl" src="./assets/girl.png" alt="" />
+      </div>
+    </section>
+
+    <section id="about">
+      <h1 class="main-head animate__animated animate__shakeX">
+        About Me
+      </h1>
+      <h3 class="sub-head">Introduction</h3>
+      <div data-aos="fade-right" class="about-container">
+        <div class="about-image">
+          <img src="./assets/about.jpeg" alt="" />
+        </div>
+        <div class="about-content">
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Illo animi
+            iusto ea quae, at fugit veniam minima! Cum illo veritatis neque
+            minus, sint maxime labore quos, nisi fuga est doloremque?
+          </p>
+          <ul>
+            <li><i class="fa-solid fa-user"></i> Ana Steel</li>
+            <li><i class="fa-solid fa-phone"></i> 9965785678</li>
+            <li><i class="fa-regular fa-envelope"></i> abc@gmail.com</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section id="skills">
+      <h1 class="main-head animate__animated animate__shakeX">
+        Skills
+      </h1>
+      <h3 class="sub-head">My Skills</h3>
+      <div data-aos="fade-left" class="skills-container">
+        <div class="chart-container">
+          
+          <div class="bars">
+            <h4 class="bar-head">HTML</h4>
+            <span class="percent">89%</span>
+            <div class="base-bar"></div>
+            <div class="html-bar base-bar"></div>
+          </div>
+        <br><br>
+         <div class="bars">
+            <h4 class="bar-head">CSS</h4>
+            <span class="percent">79%</span>
+            <div class="base-bar"></div>
+            <div class="css-bar base-bar"></div>
+          </div>
+        <br><br>
+        <div class="bars">
+            <h4 class="bar-head">JS</h4>
+            <span class="percent">92%</span>
+            <div class="base-bar"></div>
+            <div class="js-bar base-bar"></div>
+          </div>
+        <br><br>
+        <div class="bars">
+            <h4 class="bar-head">REACT</h4>
+            <span class="percent">82%</span>
+            <div class="base-bar"></div>
+            <div class="react-bar base-bar"></div>
+          </div>
+        
+        </div>
+
+        <div><img src="./assets/skill.jpeg" alt="" /></div>
+      </div>
+    </section>
+    <section id="contact">
+      <h1 class="main-head">Contacts</h1>
+      <h3 class="sub-head">My Contacts</h3>
+      <div class="contact-container">
+        <div class="icon-container"><a href="https://www.linkdin.com"><i class="fa-brands fa-linkedin"></i></a></div>
+        <div class="icon-container"><a href="https://www.github.com"><i class="fa-brands fa-square-github"></i></a></div>
+        <div class="icon-container"><a href="https://www.twitter.com"><i class="fa-brands fa-square-twitter"></i></a></div>
+        <div class="icon-container"><a href="https://www.facebook.com"><i class="fa-brands fa-facebook"></i></a></i></div>
+        <div class="icon-container"><a href="https://www.instagram.com"><i class="fa-brands fa-instagram"></i></a></i></div>
+        <div class="icon-container"><a href="https://www.envelope.com"><i class="fa-solid fa-envelope"></i></a></div>
+      </div>
+    </section>
+    <footer>
+      <p>
+        &copy; Portfolio Website - July 2025,All Rights Reserved to &reg; Ana
+        Steel
+      </p>
+      <div class="icon-container">
+        <a href=""><i class="fa-solid fa-up-long"></i></a>
+      </div>
+    </footer>
+  </body>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init();
+  </script>
+</html>
